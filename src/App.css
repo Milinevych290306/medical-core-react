@@ -14,7 +14,7 @@ body.dark-mode {
   color: #ffffff !important;
 }
 
-/* Виправлення тексту в шапці */
+
 body.dark-mode .navbar {
   background-color: #1a1a1a !important;
   border-bottom: 1px solid #333 !important;
@@ -24,14 +24,14 @@ body.dark-mode .navbar-brand {
   color: #ffffff !important;
 }
 
-/* Виправлення іконок на головній */
+
 body.dark-mode .card img {
   filter: brightness(0) invert(1) !important;
 }
 
-/* Виправлення фото лікарів */
+
 body.dark-mode .doctor-avatar {
-  filter: none !important; /* Фото не інвертуємо */
+  filter: none !important; 
   border: 2px solid #444;
 }
 
