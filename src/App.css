@@ -1,38 +1,48 @@
-.App {
-  text-align: center;
+/* Базові налаштування */
+body {
+  margin: 0;
+  transition: all 0.3s ease;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Світла тема */
+.navbar { background-color: #ffffff !important; }
+.nav-link { color: #333 !important; }
+
+/* ТЕМНА ТЕМА */
+body.dark-mode {
+  background-color: #0f0f0f !important;
+  color: #ffffff !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Виправлення тексту в шапці */
+body.dark-mode .navbar {
+  background-color: #1a1a1a !important;
+  border-bottom: 1px solid #333 !important;
+}
+body.dark-mode .nav-link, 
+body.dark-mode .navbar-brand {
+  color: #ffffff !important;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Виправлення іконок на головній */
+body.dark-mode .card img {
+  filter: brightness(0) invert(1) !important;
 }
 
-.App-link {
-  color: #61dafb;
+/* Виправлення фото лікарів */
+body.dark-mode .doctor-avatar {
+  filter: none !important; /* Фото не інвертуємо */
+  border: 2px solid #444;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Картки та тіні */
+.glass-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  border: none;
+}
+body.dark-mode .glass-card {
+  background-color: #1e1e1e !important;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4) !important;
 }
